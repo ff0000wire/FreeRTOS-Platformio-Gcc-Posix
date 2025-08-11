@@ -1,0 +1,30 @@
+{
+  "name": "FreeRTOS-Kernel",
+  "version": "11.2.0",
+  "description": "FreeRTOS Kernel for native tests",
+  "authors":
+  [
+    {
+      "name": "Patrick Prasse",
+      "email": "patrick@prasse.info",
+      "maintainer": true
+    }
+  ],
+  "license": "proprietary",
+  "frameworks": "*",
+  "platforms": "*",
+  "build": {
+    "includeDir": "FreeRTOS/Source/include",
+    "flags": [
+        "-IFreeRTOS/Source/portable/ThirdParty/GCC/Posix/"
+    ],
+    "srcDir": ".",
+    "srcFilter": [
+        "+<FreeRTOS/Source/**.c>",
+        "-<FreeRTOS/Source/portable/>",
+        "+<FreeRTOS/Source/portable/ThirdParty/GCC/Posix/*.c>",
+        "+<FreeRTOS/Source/portable/ThirdParty/GCC/Posix/utils/wait_for_event.c>",
+        "+<FreeRTOS/Source/portable/MemMang/heap_3.c>"
+    ]
+  }
+}
